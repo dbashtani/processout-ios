@@ -1,0 +1,20 @@
+Sources/ProcessOutUI/Sources/Modules/NativeAlternativePayment/Interactor/NativeAlternativePaymentDefaultInteractor.swift
+  s_d67b470fdc128c::t_0ee55c0ca8d60d 410-416,424,426-427
+  s_d67b470fdc128c::t_b475bb7972be77 417-423,425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "738916f98e65c842a6a89048a3e9fd7d96c05a44",
+  "prompts": {},
+  "sessions": {
+    "s_d67b470fdc128c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1bfe2921-f645-4f6f-b2e1-bee57f955c8a",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Diyar Bashtani <mohammad.bashtani@glovoapp.com>"
+    }
+  }
+}
